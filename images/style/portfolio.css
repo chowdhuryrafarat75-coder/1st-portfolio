@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* shared style */
+.font-open-sans- {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.btn{
+    background-color: #FD6E0A;
+    border: none;
+    padding: 18px 35px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+     /* align-items: center; */
+     cursor: pointer;
+}   
+
+/* main style  */
+.logo h2{
+    font-size: 45px; 
+    font-weight: 900;
+}
+.color-red{
+    color: red;
+}
+
+header{
+    background-color:#e0c3b0;
+    padding-top: 50px;
+    background: url(../developer.png), url(../header_bg.png), #e0c3b0;
+    background-position: top left, bottom right;
+    background-repeat: no-repeat;
+}
+header, body{
+    overflow-x: hidden;
+nav{
+    width: 71%;
+    max-width: 1707px;
+    /* border: 1px solid red; */
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .menu{
+    display: flex;
+    list-style: none;
+    gap: 51px;
+    align-items: center;
+}
+nav .menu a{
+    font-size: 20px;
+    color:#474747 ;
+    text-decoration: none;
+}
+#banner{
+    /* border: 1px solid red; */
+    margin: 47px 38px 0 230px;
+    display: flex;
+    align-items: center;
+}
+#banner .banner-content{
+    max-width: 585px;
+}
+#banner .banner-content h2{
+font-size: 45px;
+font-weight: 600px;
+color: #474747;
+margin-bottom: 5px;
+}
+#banner .banner-content h1{
+    font-size: 85px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 20px;
+}
+#banner .banner-content p{
+    font-size: 18px;
+    color: #757575;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+#banner .banner-image img{
+max-width: 585px;
+}
+#about{
+    padding-top: 130px;
+}
+
+#about .abou-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #f0cfb6;
+    padding: 131px 156px;
+}
